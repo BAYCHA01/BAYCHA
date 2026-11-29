@@ -233,8 +233,8 @@
   "update": {
     "enabled": false,
     "force_update": false,
-    "latest_version_code": 24,
-    "latest_version_name": "3.10.1",
+    "latest_version_code": 1,
+    "latest_version_name": "1",
     "title": "تحديث جديد متاح!",
     "message": "يتوفر إصدار جديد من التطبيق يحتوي على تحسينات في الأداء وميزات جديدة. قم بالتحديث الآن للحصول على أفضل تجربة.",
     "icon": "",
@@ -260,12 +260,12 @@
     "fallback_network": "admob",
     "admob": {
       "enabled": true,
-      "app_id": "",
-      "banner_id": "",
-      "interstitial_id": "",
-      "native_id": "",
-      "app_open_id": "",
-      "rewarded_id": ""
+      "app_id": "ca-app-pub-8787914644651926~3583501144",
+      "banner_id": "ca-app-pub-8787914644651926/8003533549",
+      "interstitial_id": "ca-app-pub-8787914644651926/3969075291",
+      "native_id": "ca-app-pub-8787914644651926/5609460027",
+      "app_open_id": "ca-app-pub-8787914644651926/6227151514",
+      "rewarded_id": "ca-app-pub-8787914644651926/1067579787"
     },
     "max": {
       "enabled": false,
