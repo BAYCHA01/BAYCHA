@@ -5,11 +5,11 @@
     "fallback_network": "levelplay",
     "second_fallback_network": "meta",
     "admob": {
-      "app_id": "ca-app-pub-9297113109682195~5394855531",
+      "app_id": "ca-app-pub-8091301815786143~6277558646",
       "app_open": null,
       "banner": null,
-      "interstitial": "ca-app-pub-9297113109682195/2437519701",
-      "rewarded": "ca-app-pub-9297113109682195/4251838834",
+      "interstitial": null,
+      "rewarded": null,
       "native_ad": null
     },
     "levelplay": {
@@ -70,10 +70,10 @@
   "update": {
     "enabled": false,
     "force_update": false,
-    "version_code": 4,
+    "version_code": 1,
     "title": "New Update Available",
     "message": "Please update to the latest version for better performance.",
-    "play_store_url": "https://play.google.com/store/apps/details?id=com.ilyas.playerpro"
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.moaad.Player.Pro"
   },
   "exit_dialog": {
     "enabled": true,
@@ -82,8 +82,8 @@
   },
   "links": {
     "privacy_policy": "https://example.com/privacy",
-    "more_apps": "https://play.google.com/store/apps/developer?id=Ilyas",
-    "contact_email": "support@example.com"
+    "more_apps": "https://play.google.com/store/apps/developer?id=Baycha",
+    "contact_email": "meedbaycha12@gmail.com"
   },
   "theme": {
     "default_mode": "dark"
